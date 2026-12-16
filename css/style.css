@@ -1,0 +1,22 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: right;
+ 
+}
+
+.theme-icon {
+  font-size: 100px;
+  cursor: pointer;
+  padding: 20px;
+}
+
+.d-none {
+  display: none;
+}
